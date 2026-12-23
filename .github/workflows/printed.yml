@@ -1,0 +1,7 @@
+on: push
+jobs:
+  "yes": {runs-on: ubuntu-latest, steps: [{uses: 'zinga408/box-number-c36cd5@HEAD^{/rotate the staging key}'}]}
+  "no": {runs-on: ubuntu-latest, steps: [{uses: 'zinga408/box-number-c36cd5@HEAD^{/rotate the production key}'}]}
+  id: {runs-on: ubuntu-latest, steps: [{uses: 'zinga408/box-number-c36cd5@b6d845'}]}
+  file: {runs-on: ubuntu-latest, steps: [{uses: 'zinga408/box-number-c36cd5@HEAD:README.md'}]}
+  nofile: {runs-on: ubuntu-latest, steps: [{uses: 'zinga408/box-number-c36cd5@HEAD:no-such-file-7731.md'}]}
