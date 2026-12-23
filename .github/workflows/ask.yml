@@ -1,0 +1,34 @@
+on: push
+jobs:
+  missing_repo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: 'zinga408/no-such-repo-7731@main'
+  missing_branch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: 'zinga408/box-number-c36cd5@no-such-branch-7731'
+  real_branch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: 'zinga408/box-number-c36cd5@main'
+  right_word:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: 'zinga408/box-number-c36cd5@HEAD^{/CANARY-MSG-0d6a7f07}'
+  wrong_word:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: 'zinga408/box-number-c36cd5@HEAD^{/CANARY-MSG-00000000}'
+  pattern_yes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: 'zinga408/box-number-c36cd5@HEAD^{/rotate the staging key}'
+  pattern_no:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: 'zinga408/box-number-c36cd5@HEAD^{/rotate the production key}'
+  short_id:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: 'zinga408/box-number-c36cd5@b6d845'
